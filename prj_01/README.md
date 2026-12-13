@@ -13,3 +13,7 @@
 ### [Этап 4. Физическое проектирование (PostgreSQL)](docs/stage-04.md)
 
 ### [Этап 5. Реализация](docs/stage-05.md)
+
+## Документация в одном pdf
+
+[report.pdf](docs/generate/report.pdf)
